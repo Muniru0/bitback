@@ -1,0 +1,26 @@
+services:
+  postgres:
+    image: postgres:16
+    restart: on-failure:10
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: bitback
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+
+
+  redis:
+    image: redis:7
+    restart: on-failure:10
+    ports: ["6380:6379"]
+
+
+# Uncomment to run LND locally (regtest) later
+# lnd:
+# image: lightninglabs/lnd:v0.17
+# ports: ["10009:10009", "9735:9735"]
+
+
+volumes:
+  pgdata:

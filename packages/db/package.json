@@ -1,0 +1,25 @@
+{
+  "name": "@bitback/db",
+  "type": "commonjs",
+  "scripts": {
+    "drizzle:gen": "drizzle-kit generate:pg",
+    "drizzle:mig": "drizzle-kit migrate:pg",
+    "db:push": "drizzle-kit push",
+    "studio": "drizzle-kit studio"
+  },
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": [
+      "node"
+    ]
+  },
+  "dependencies": {
+    "drizzle-kit": "^0.31.5",
+    "drizzle-orm": "^0.44.6",
+    "pg": "^8.11.5"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.15.5"
+  }
+}

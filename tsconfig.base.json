@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@ui/*": ["packages/ui/src/*"],
+      "@sdk/*": ["packages/sdk/src/*"],
+      "@db/*": ["packages/db/*"],
+      "@utils/*": ["packages/utils/src/*"],
+      "@web/*": ["apps/web/src/*"]
+    }
+  }
+}
